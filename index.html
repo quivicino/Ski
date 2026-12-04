@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css?v=4">
+  <script src="colori-notturni.js?v=1" data-chiave="ski.notturni"></script>
 </head>
 <body>
   <div class="app">
@@ -92,6 +93,14 @@
             <option value="topo" selected>Topografica</option>
             <option value="stradale">Stradale</option>
             <option value="satellite">Satellite</option>
+          </select>
+        </label>
+
+        <label class="auto" for="notturni">
+          <span>COLORI NOTTURNI</span>
+          <select id="notturni">
+            <option value="1" selected>Sì</option>
+            <option value="0">No</option>
           </select>
         </label>
 
